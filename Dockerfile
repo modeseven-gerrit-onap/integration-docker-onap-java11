@@ -1,4 +1,4 @@
-FROM openjdk:11.0.5-jre-slim
+FROM openjdk:11.0.6-jre-slim
 
 LABEL maintainer="ONAP Integration team, morgan.richomme@orange.com"
 LABEL Description="Reference ONAP JAVA 11 image"
