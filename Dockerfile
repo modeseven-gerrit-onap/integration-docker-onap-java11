@@ -9,6 +9,9 @@ ENV JAVA_SEC_OPTS=""
 ARG user=onap
 ARG group=onap
 
+# Install additional tools
+RUN apk add --no-cache openssl
+
 # Create a group and user
 RUN addgroup -S $group && adduser -G $group -D $user && \
     mkdir /var/log/$user && \
