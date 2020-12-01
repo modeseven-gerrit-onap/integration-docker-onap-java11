@@ -4,9 +4,13 @@ This project aims to produce a reference ONAP baseline including JAVA 11.
 
 ## versions
 
+### 7.2.0
+
+Added 'openssl' (OpenSSL 1.1.1g  21 Apr 2020)
+
 ### 7.1.0
 
-It is based on adoptopenjdk/openjdk11:jre-11.0.8_10-alpine
+It is based on adoptopenjdk/openjdk11:jre-11.0.8\_10-alpine
 
 Alpine images are GPLv3 free, which is required by the TSC.
 
