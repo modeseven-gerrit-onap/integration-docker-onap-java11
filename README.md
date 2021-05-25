@@ -5,6 +5,11 @@ following the seccom receommendations [1]
 
 ## versions
 
+### 9.0.0
+
+Update to Java 11.0.11 on alpine 3.13.5
+based on image adoptopenjdk/openjdk11:jre-11.0.11\_9-alpine
+
 ### 8.0.0
 
 Update Java to 11.0.9
