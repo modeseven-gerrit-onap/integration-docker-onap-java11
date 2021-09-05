@@ -10,7 +10,7 @@ ARG user=onap
 ARG group=onap
 
 # Install additional tools
-RUN apk add --no-cache openssl
+RUN apk add --no-cache openssl ca-certificates
 
 # Create a group and user
 RUN addgroup -S $group && adduser -G $group -D $user && \
