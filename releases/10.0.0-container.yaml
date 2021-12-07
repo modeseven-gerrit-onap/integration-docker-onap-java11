@@ -1,0 +1,8 @@
+distribution_type: 'container'
+container_release_tag: '10.0.0'
+project: 'integration/docker/onap-java11'
+log_dir: 'integration-docker-onap-java11-docker-merge-master/105/'
+ref: 837d0e7c04a5c27c563cc372e51d66677edaef28
+containers:
+    - name: 'integration-java11'
+      version: 'latest'
