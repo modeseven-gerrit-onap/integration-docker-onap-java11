@@ -1,4 +1,4 @@
-FROM adoptopenjdk/openjdk11:jre-11.0.13_8-alpine
+FROM adoptopenjdk/openjdk11:jre-11.0.15_10-alpine
 
 LABEL maintainer="ONAP Integration team, morgan.richomme@orange.com"
 LABEL Description="Reference ONAP JAVA 11 image based on alpine"
