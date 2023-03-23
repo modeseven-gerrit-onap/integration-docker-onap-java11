@@ -3,7 +3,21 @@
 This project aims to produce a reference ONAP baseline including JAVA 11
 following the seccom receommendations [1]
 
+## Build
+
+ONAP Java Dockerfile allows user to build ONAP base Java image based on Java 11 and Java 17.
+Building each version depends on build-arg passed by user:
+
+- Java 11 (default) can be build using `docker build . --build-arg java_ver=onap-java11` but in that case
+  `--build-arg` is optional
+- Java 17 can be build using `docker build . --build-arg java_ver=onap-java17`
+
 ## versions
+
+### 12.0.0
+
+Update Dockerfile to build both Java 11 and Java 17 base images
+Change base image to eclipse-temurin
 
 ### 9.0.0
 
@@ -33,7 +47,7 @@ under /app/app.jar.
 
 You may specify two env variables to customize the way you are starting java:
 
-- ENV JAVA_OPTS: by default set to -Xms256m -Xmx1g
-- ENV JAVA_SEC_OPTS: empty by default
+- ENV JAVA\_OPTS: by default set to -Xms256m -Xmx1g
+- ENV JAVA\_SEC\_OPTS: empty by default
 
 [1]: https://git.onap.org/integration/seccom/tree/recommended_versions.yaml
